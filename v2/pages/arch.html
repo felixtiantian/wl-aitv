@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>新架构 · 软终端 — AITV</title>
+<link rel="stylesheet" href="../css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+<div id="loader"><div class="loader-logo">AITV</div><div class="loader-dots"><span></span><span></span><span></span></div></div>
+
+<nav id="navbar">
+  <a href="../index.html" class="nav-logo">AITV</a>
+  <a href="../index.html" class="nav-back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>返回首页</a>
+  <ul class="nav-links">
+    <a href="../index.html">首页</a>
+    <a href="fanping.html">泛屏产品</a>
+    <a href="res.html">RES4.0</a>
+    <a href="reco.html">推荐系统</a>
+    <a href="fast.html">FAST广告</a>
+    <a href="arch.html" class="active">新架构</a>
+  </ul>
+</nav>
+
+<div class="page-header">
+  <div class="ph-bg"></div>
+  <div class="breadcrumb reveal">
+    <a href="../index.html">首页</a><span>/</span><span class="current">新架构 · 软终端适配</span>
+  </div>
+  <h1 class="reveal"><span class="hl">新架构</span> · 软终端</h1>
+  <p class="reveal">底座 + 悟空引擎 + 电视小程序 — 技术驱动架构跃迁，实现高效交付</p>
+</div>
+
+<!-- BACKGROUND -->
+<section class="section">
+  <div class="reveal">
+    <div class="sl">Background</div>
+    <h2 class="st">背景：为什么需要新架构？</h2>
+    <p class="ss">基于当前历史包袱与业务约束，现有架构难承未来快速发展，架构亟需调整</p>
+  </div>
+  <div class="ac" style="margin-top:60px">
+    <div class="card reveal rd1" style="border-color:rgba(255,100,100,.2)">
+      <h3 style="font-size:20px;font-weight:800;margin-bottom:16px">🔧 业务复杂度高</h3>
+      <div class="pfeats">
+        <div class="pfeat">各省侧存在很强的业务特性</div>
+        <div class="pfeat">涉及多个环节的个性化配置</div>
+        <div class="pfeat">很多交互细节分省定制设计</div>
+        <div class="pfeat">难以推动产品统一化</div>
+      </div>
+    </div>
+    <div class="card reveal rd2" style="border-color:rgba(255,159,10,.2)">
+      <h3 style="font-size:20px;font-weight:800;margin-bottom:16px">⏰ 验收流程长</h3>
+      <div class="pfeats">
+        <div class="pfeat">验收环节环环相扣</div>
+        <div class="pfeat">任何节点卡顿导致整个流程停滞</div>
+        <div class="pfeat">需求调整后需"从头再来"</div>
+        <div class="pfeat">多方参与协调成本高</div>
+      </div>
+    </div>
+    <div class="card reveal rd3" style="border-color:rgba(191,90,242,.2)">
+      <h3 style="font-size:20px;font-weight:800;margin-bottom:16px">⚡ 技术挑战大</h3>
+      <div class="pfeats">
+        <div class="pfeat">三方SO库与lib库深度耦合</div>
+        <div class="pfeat">升级/替换风险高</div>
+        <div class="pfeat">部分定制化业务与系统深度耦合</div>
+        <div class="pfeat">代码内嵌逻辑复杂，重构难度大</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TECH EXPLORATION -->
+<section class="section-sm" style="background:linear-gradient(180deg,#000 0%,rgba(10,132,255,.03) 50%,#000 100%)">
+  <div class="reveal">
+    <div class="sl">Technology Exploration</div>
+    <h2 class="st">技术探索：引擎驱动<br>研发范式革新</h2>
+  </div>
+  <div class="ac" style="margin-top:60px">
+    <div class="card reveal rd1">
+      <h3 style="font-size:20px;font-weight:800;margin-bottom:16px">01 初步积累</h3>
+      <p style="font-size:14px;color:var(--text-faint);margin-bottom:16px">在"随心看"业务中试点，应用新的技术框架并积累相关经验，跑通业务流程</p>
+    </div>
+    <div class="card reveal rd2">
+      <h3 style="font-size:20px;font-weight:800;margin-bottom:16px">02 核心业务验证</h3>
+      <p style="font-size:14px;color:var(--text-faint);margin-bottom:16px">将"江苏看点"核心业务进行框架改造，目前已经上线，验证了"引擎+小程序"模式</p>
+    </div>
+    <div class="card reveal rd3">
+      <h3 style="font-size:20px;font-weight:800;margin-bottom:16px">03 复制扩展</h3>
+      <p style="font-size:14px;color:var(--text-faint);margin-bottom:16px">在"江苏周边生活"、"长城车机"、"影视Agent"等多个场景中应用，确定模式稳定性和可复制性</p>
+    </div>
+  </div>
+  <div class="card reveal" style="margin-top:32px;padding:48px;text-align:center;border-color:rgba(48,209,88,.2)">
+    <h3 style="font-size:22px;font-weight:800;margin-bottom:12px">04 构建标准化开发模式</h3>
+    <p style="font-size:15px;color:var(--text-dim);max-width:600px;margin:0 auto">通过将"引擎+小程序"等经验固化为标准化开发模式，并在泛屏新项目中全面推行，实现了<strong style="color:#fff">开发效率与新项目启动速度的显著提升</strong></p>
+  </div>
+</section>
+
+<!-- ARCHITECTURE -->
+<section class="section">
+  <div class="reveal">
+    <div class="sl">Architecture</div>
+    <h2 class="st">新应用架构<br>底座 + 引擎 + 小程序</h2>
+    <p class="ss">全新Launcher架构升级，一体化底座引擎赋能多端通用，以Vue电视小程序承载AI创新应用</p>
+  </div>
+  <div class="card reveal" style="margin-top:60px;padding:48px">
+    <h3 style="font-size:20px;font-weight:800;margin-bottom:24px;text-align:center">核心五大能力</h3>
+    <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:16px;text-align:center">
+      <div style="padding:24px;background:rgba(10,132,255,.06);border-radius:16px;border:1px solid rgba(10,132,255,.12)">
+        <div style="font-size:28px;margin-bottom:10px">⚡</div>
+        <h4 style="font-size:14px;font-weight:700;margin-bottom:6px">悟空引擎</h4>
+        <p style="font-size:11px;color:var(--text-faint)">驱动上层应用业务场景，保障高性能与流畅性</p>
+      </div>
+      <div style="padding:24px;background:rgba(191,90,242,.06);border-radius:16px;border:1px solid rgba(191,90,242,.12)">
+        <div style="font-size:28px;margin-bottom:10px">🎬</div>
+        <h4 style="font-size:14px;font-weight:700;margin-bottom:6px">播放器</h4>
+        <p style="font-size:11px;color:var(--text-faint)">核心功能模块，自主可控，灵活可替换</p>
+      </div>
+      <div style="padding:24px;background:rgba(48,209,88,.06);border-radius:16px;border:1px solid rgba(48,209,88,.12)">
+        <div style="font-size:28px;margin-bottom:10px">🔌</div>
+        <h4 style="font-size:14px;font-weight:700;margin-bottom:6px">插件化升级</h4>
+        <p style="font-size:11px;color:var(--text-faint)">功能模块灵活扩展，支持热更新升级</p>
+      </div>
+      <div style="padding:24px;background:rgba(255,159,10,.06);border-radius:16px;border:1px solid rgba(255,159,10,.12)">
+        <div style="font-size:28px;margin-bottom:10px">🔒</div>
+        <h4 style="font-size:14px;font-weight:700;margin-bottom:6px">安全能力</h4>
+        <p style="font-size:11px;color:var(--text-faint)">加解密、安全校验，防篡改</p>
+      </div>
+      <div style="padding:24px;background:rgba(255,100,100,.06);border-radius:16px;border:1px solid rgba(255,100,100,.12)">
+        <div style="font-size:28px;margin-bottom:10px">🤖</div>
+        <h4 style="font-size:14px;font-weight:700;margin-bottom:6px">AI能力</h4>
+        <p style="font-size:11px;color:var(--text-faint)">爱小宝RTC语音交互，对接GAIA大模型</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Architecture stack -->
+  <div class="tech-grid reveal" style="margin-top:32px">
+    <div class="tech-card"><h4>底座 Framework</h4><p>基础框架/基础SDK/扩展SDK</p></div>
+    <div class="tech-card"><h4>悟空引擎 Wukong Engine</h4><p>瀑布流/详情页/搜索/足迹/筛选</p></div>
+    <div class="tech-card"><h4>AI播放器 AI Player</h4><p>点播/直播/短视频/AI能力</p></div>
+    <div class="tech-card"><h4>电视小程序 TV MiniApp</h4><p>爱优腾/语音/多屏互动/融合广告</p></div>
+    <div class="tech-card"><h4>AI空间 AI Space</h4><p>影视Agent/爱小宝/RTC对话</p></div>
+    <div class="tech-card"><h4>基础小程序</h4><p>随心看/周边生活/融合推荐</p></div>
+  </div>
+</section>
+
+<!-- PLAYER -->
+<section class="section-sm" style="background:linear-gradient(180deg,#000 0%,rgba(48,209,88,.02) 50%,#000 100%)">
+  <div class="reveal">
+    <div class="sl">Self-developed Player</div>
+    <h2 class="st">自研播放器<br>基于ExoPlayer，底座核心能力集成</h2>
+  </div>
+  <div class="ac" style="margin-top:60px">
+    <div class="card reveal rd1">
+      <h3 style="font-size:20px;font-weight:800;margin-bottom:16px">业务场景覆盖</h3>
+      <div class="pfeats">
+        <div class="pfeat">点播 / 直播 / 瀑布流 / 沉浸式 / 短视频</div>
+        <div class="pfeat">基础操作：播放/暂停/快进/倍速/音量/拖动</div>
+        <div class="pfeat">界面控制：亮度/播放状态/首帧渲染</div>
+        <div class="pfeat">支持H.264/H.265视频及AAC音频</div>
+      </div>
+    </div>
+    <div class="card reveal rd2">
+      <h3 style="font-size:20px;font-weight:800;margin-bottom:16px">自研优势</h3>
+      <div class="pfeats">
+        <div class="pfeat">摒弃厂商依赖，掌握技术主动权</div>
+        <div class="pfeat">深度功能定制，支持复杂业务场景</div>
+        <div class="pfeat">高度可控，统一跨端播放体验</div>
+        <div class="pfeat">技术框架优化空间大</div>
+      </div>
+    </div>
+    <div class="card reveal rd3">
+      <h3 style="font-size:20px;font-weight:800;margin-bottom:16px">落地进度</h3>
+      <div class="pfeats">
+        <div class="pfeat">甘肃版本已集成自研播放器并上线</div>
+        <div class="pfeat">福建、海南等省份已集成并提供测试版本</div>
+        <div class="pfeat">软终端/中屏/闺蜜机等全面适配</div>
+        <div class="pfeat">覆盖6个Android系统版本（6/8/9/11/13/14）</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOFT TERMINAL -->
+<section class="section">
+  <div class="reveal">
+    <div class="sl">Soft Terminal</div>
+    <h2 class="st">软终端：新架构赋能<br>集成自研播放器，实现业务突破</h2>
+  </div>
+  <div class="ac" style="margin-top:60px">
+    <div class="card reveal rd1">
+      <h3 style="font-size:20px;font-weight:800;margin-bottom:16px">🏠 端侧能力</h3>
+      <div class="pfeats">
+        <div class="pfeat">一键开机：爱小宝开机或M键一键拉起认证</div>
+        <div class="pfeat">MAC兑换：虚拟MAC兑换，完成主流程认证/激活</div>
+        <div class="pfeat">播放器：基于Exo自研，支撑各类媒体类型</div>
+        <div class="pfeat">AI能力：依托爱小宝基于GAIA模型意图交互</div>
+      </div>
+    </div>
+    <div class="card reveal rd2">
+      <h3 style="font-size:20px;font-weight:800;margin-bottom:16px">🧩 配套平台建设（SCS）</h3>
+      <div class="pfeats">
+        <div class="pfeat">MAC兑换：预生成MAC，提供加密接口</div>
+        <div class="pfeat">账号管理：后台运营能力，管理账号与MAC设备关系</div>
+        <div class="pfeat">小程序热更新：支持动态、分群热更新前端小程序</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Advantages and Challenges -->
+  <div class="ac2" style="margin-top:32px">
+    <div class="card reveal" style="border-color:rgba(48,209,88,.2)">
+      <h3 style="font-size:20px;font-weight:800;margin-bottom:16px">✅ 优势</h3>
+      <div class="pfeats">
+        <div class="pfeat">电视小程序化开发：迭代快、热更新前端(云端热更新)，升级效率高</div>
+        <div class="pfeat">自研引擎深度优化：聚焦遥控器焦点和渲染时延</div>
+        <div class="pfeat">底座能力复用：统一底座多终端复用，减少重复研发与测试</div>
+        <div class="pfeat">灰度、增量升级：根据终端型号、用户分群升级降低风险</div>
+      </div>
+    </div>
+    <div class="card reveal" style="border-color:rgba(255,100,100,.2)">
+      <h3 style="font-size:20px;font-weight:800;margin-bottom:16px">⚠️ 挑战</h3>
+      <div class="pfeats">
+        <div class="pfeat">芯片厂商较多（海思/联发科/国产自研），统一软终端适配难度高</div>
+        <div class="pfeat">老旧智能电视CPU/内存有限，需在有限资源下实现解码渲染</div>
+        <div class="pfeat">Android高版本权限收紧，部分功能适配开发难度大</div>
+        <div class="pfeat">媒体流适配：H.264/H.265等多种编码格式，兼容周期拉长</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPLOYMENT STATUS -->
+<section class="section-sm" style="background:linear-gradient(180deg,#000 0%,rgba(191,90,242,.03) 50%,#000 100%)">
+  <div class="reveal">
+    <div class="sl">Deployment Status</div>
+    <h2 class="st">全国版本落地进度</h2>
+  </div>
+  <div class="pgrid" style="margin-top:60px">
+    <div class="pcol reveal">
+      <h3>🔵 核心项目落地</h3>
+      <div class="pi"><span class="pn">7月-10月 <span>贵州CS项目验证</span></span><span class="pb bdone">✅ 已完成</span></div>
+      <p style="font-size:13px;color:var(--text-faint);margin-top:12px;line-height:1.6">7月确立为贵州CS项目技术底座，10月完成全省20万用户上线平稳运行，验证高并发大规模场景可靠性</p>
+      <div class="pi" style="margin-top:16px"><span class="pn">1+8设备版本 <span>适配进行中</span></span><span class="pb btest">🔵 大多数场景优于传统</span></div>
+    </div>
+    <div class="pcol reveal">
+      <h3>📱 中屏版本全面铺开</h3>
+      <div class="pi"><span class="pn">重庆 <span>8万多用户</span></span><span class="pb bdone">✅ 已上线</span></div>
+      <div class="pi"><span class="pn">甘肃</span><span class="pb bdone">✅ 已上线</span></div>
+      <div class="pi"><span class="pn">广西/海南/福建</span><span class="pb btest">🔵 已转测试</span></div>
+      <p style="font-size:13px;color:var(--text-faint);margin-top:12px;line-height:1.6">依托新架构组件化能力，快速完成带屏音箱、PAD等中屏设备适配，具备全国快速复制条件</p>
+    </div>
+  </div>
+  <div class="stat-row reveal" style="margin-top:48px">
+    <div class="stat-item"><div class="sv">22个</div><div class="sl">核心组件支持</div></div>
+    <div class="stat-item"><div class="sv">30+款</div><div class="sl">设备适配验证</div></div>
+    <div class="stat-item"><div class="sv">6个</div><div class="sl">Android系统版本</div></div>
+    <div class="stat-item"><div class="sv">7省</div><div class="sl">搜推演示环境搭建</div></div>
+  </div>
+</section>
+
+<!-- FUTURE PLAN -->
+<section class="section">
+  <div class="reveal">
+    <div class="sl">Future Plan</div>
+    <h2 class="st">后续计划<br>快速输出各省版本，推动验收落地</h2>
+  </div>
+  <div class="ac" style="margin-top:60px">
+    <div class="card reveal rd1">
+      <h3 style="font-size:20px;font-weight:800;margin-bottom:16px">🏗️ 架构演进工作</h3>
+      <div class="pfeats">
+        <div class="pfeat">性能优化：架构/引擎/播放器持续改进优化</div>
+        <div class="pfeat">引擎适配：小程序下载/加载问题</div>
+        <div class="pfeat">版本输出：输出各省新架构版本</div>
+      </div>
+    </div>
+    <div class="card reveal rd2">
+      <h3 style="font-size:20px;font-weight:800;margin-bottom:16px">🔌 通用能力集成</h3>
+      <div class="pfeats">
+        <div class="pfeat">三方SDK集成：快速集成各省三方SDK</div>
+        <div class="pfeat">能力补齐：FAST/动态角标能力集成</div>
+      </div>
+    </div>
+    <div class="card reveal rd3">
+      <h3 style="font-size:20px;font-weight:800;margin-bottom:16px">📦 组件适配</h3>
+      <div class="pfeats">
+        <div class="pfeat">协同运营整理的组件适配完成，已转测试</div>
+        <div class="pfeat">3月底QA</div>
+        <div class="pfeat">借助融合推荐完善全EPG场景推荐，支持无限瀑布流形态</div>
+      </div>
+    </div>
+  </div>
+  <div class="card reveal" style="margin-top:32px;padding:48px;border-color:rgba(255,159,10,.2)">
+    <h3 style="font-size:20px;font-weight:800;margin-bottom:16px;text-align:center">🌐 环境建设</h3>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px">
+      <div>
+        <h4 style="font-size:16px;font-weight:700;margin-bottom:12px;color:var(--accent)">中心GAIA服务</h4>
+        <div class="pfeats">
+          <div class="pfeat">演示环境：基于中心GAIA搭建各省侧工作流，EA入口配置</div>
+          <div class="pfeat">正式环境：省侧落地GAIA，SCS服务本地部署</div>
+        </div>
+      </div>
+      <div>
+        <h4 style="font-size:16px;font-weight:700;margin-bottom:12px;color:var(--accent3)">中心搜推服务</h4>
+        <div class="pfeats">
+          <div class="pfeat">演示环境：运维快速搭建各省搜推演示，7个省份已搭建</div>
+          <div class="pfeat">正式环境：小批量体验用户可由中心提供服务</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="fl">AITV</div>
+  <div class="ft">泛屏 AI 终端平台 / Powered by Intelligence</div>
+  <div class="fc">© 2026 AITV. All rights reserved.</div>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

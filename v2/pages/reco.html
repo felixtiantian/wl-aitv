@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>推荐系统 2026 — AITV</title>
+<link rel="stylesheet" href="../css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+<div id="loader"><div class="loader-logo">AITV</div><div class="loader-dots"><span></span><span></span><span></span></div></div>
+
+<nav id="navbar">
+  <a href="../index.html" class="nav-logo">AITV</a>
+  <a href="../index.html" class="nav-back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>返回首页</a>
+  <ul class="nav-links">
+    <a href="../index.html">首页</a>
+    <a href="fanping.html">泛屏产品</a>
+    <a href="res.html">RES4.0</a>
+    <a href="reco.html" class="active">推荐系统</a>
+    <a href="fast.html">FAST广告</a>
+    <a href="arch.html">新架构</a>
+  </ul>
+</nav>
+
+<div class="page-header">
+  <div class="ph-bg"></div>
+  <div class="breadcrumb reveal">
+    <a href="../index.html">首页</a><span>/</span><span class="current">推荐系统 2026</span>
+  </div>
+  <h1 class="reveal"><span class="hl">推荐系统</span> 2026</h1>
+  <p class="reveal">融合推荐平台 · 技术体系 · 运营验证 — 从热门到个性化到生成式推荐</p>
+</div>
+
+<!-- CONTENTS -->
+<section class="section">
+  <div class="reveal">
+    <div class="sl">Contents</div>
+    <h2 class="st">四大板块</h2>
+    <p class="ss">现状与价值 / 产品与场景 / 技术体系 / 运营与验证</p>
+  </div>
+  <div class="nav-cards reveal" style="margin-top:60px">
+    <a href="#value" class="nav-card">
+      <span class="nc-icon">📊</span>
+      <div class="nc-title">现状与价值</div>
+      <div class="nc-desc">内容更丰富、用户更分层、注意力更碎片——全触点运营的关键：提升匹配效率</div>
+      <div class="nc-tags"><span class="tag tt">挑战与机遇</span></div>
+    </a>
+    <a href="#product" class="nav-card">
+      <span class="nc-icon">🏗️</span>
+      <div class="nc-title">产品与场景</div>
+      <div class="nc-desc">融合推荐产品能力总览，多屏全场景触点覆盖，场景矩阵完整呈现</div>
+      <div class="nc-tags"><span class="tag ta">17+落地规模</span><span class="tag ta">85+推荐场景</span></div>
+    </a>
+    <a href="#tech" class="nav-card">
+      <span class="nc-icon">⚙️</span>
+      <div class="nc-title">技术体系</div>
+      <div class="nc-desc">从热门→个性化→生成式三阶段演进，工程体系架构与性能要点</div>
+      <div class="nc-tags"><span class="tag te">≤100ms低时延</span></div>
+    </a>
+    <a href="#ops" class="nav-card">
+      <span class="nc-icon">📈</span>
+      <div class="nc-title">运营与验证</div>
+      <div class="nc-desc">人工+算法协同，AB实验体系，效果验证口径与复盘沉淀机制</div>
+      <div class="nc-tags"><span class="tag ttok">CTR提升 · 护栏通过</span></div>
+    </a>
+  </div>
+</section>
+
+<!-- VALUE -->
+<section class="section-sm" id="value" style="background:linear-gradient(180deg,#000 0%,rgba(10,132,255,.03) 50%,#000 100%)">
+  <div class="reveal">
+    <div class="sl">01 / Value Proposition</div>
+    <h2 class="st">现状与挑战<br>价值主张</h2>
+  </div>
+  <div class="ac" style="margin-top:60px">
+    <div class="card reveal rd1" style="border-color:rgba(255,100,100,.2)">
+      <h3 style="font-size:20px;font-weight:800;margin-bottom:16px">🚨 挑战1：首屏承接压力上升</h3>
+      <p style="font-size:14px;color:var(--text-faint);line-height:1.7;margin-bottom:16px">内容供给加速"微短化"，用户试错更快、决策更短——对首屏命中率和个性化匹配提出更高要求。</p>
+      <div class="pfeats">
+        <div class="pfeat">2025年1-8月已上线325部横屏微短剧（同比增长24.52%）</div>
+        <div class="pfeat">小米数据：长剧首集弃剧率均值40%，微剧72%</div>
+        <div class="pfeat">微短剧点开即看、决策更快，首屏命中更关键</div>
+      </div>
+    </div>
+    <div class="card reveal rd2" style="border-color:rgba(255,159,10,.2)">
+      <h3 style="font-size:20px;font-weight:800;margin-bottom:16px">🚨 挑战2：多场景口径更复杂</h3>
+      <p style="font-size:14px;color:var(--text-faint);line-height:1.7;margin-bottom:16px">直播/点播/应用等场景活跃差异明显，单一指标难解释变化。需要AB验证，降低归因与决策成本。</p>
+      <div class="pfeats">
+        <div class="pfeat">按直播/点播分场景设目标</div>
+        <div class="pfeat">避免"单一指标解释一切"</div>
+        <div class="pfeat">AB验证 + 护栏指标</div>
+      </div>
+    </div>
+    <div class="card reveal rd3" style="border-color:rgba(191,90,242,.2)">
+      <h3 style="font-size:20px;font-weight:800;margin-bottom:16px">🚨 挑战3：活跃波动更明显</h3>
+      <p style="font-size:14px;color:var(--text-faint);line-height:1.7;margin-bottom:16px">节假日/热点事件对活跃与时长的拉动更显著，日常经营更依赖精细运营与快速响应。</p>
+      <div class="pfeats">
+        <div class="pfeat">节假日/暑假节点驱动强</div>
+        <div class="pfeat">精细运营+快速响应</div>
+        <div class="pfeat">把"感觉有效"变成"数据可证明"</div>
+      </div>
+    </div>
+  </div>
+  <!-- Value Proposition -->
+  <div class="ac" style="margin-top:32px">
+    <div class="card reveal rd1" style="border-color:rgba(48,209,88,.25)">
+      <h3 style="font-size:20px;font-weight:800;margin-bottom:12px">💡 价值主张1：经验放大</h3>
+      <p style="font-size:14px;color:var(--text-faint);margin-bottom:12px">首屏更准、覆盖更广，兼顾热门与长尾</p>
+      <div class="pfeats">
+        <div class="pfeat">运营把控方向：内容池、人群策略、重点专题</div>
+        <div class="pfeat">算法负责规模化分发：多入口、多坑位、多场景</div>
+      </div>
+    </div>
+    <div class="card reveal rd2" style="border-color:rgba(10,132,255,.25)">
+      <h3 style="font-size:20px;font-weight:800;margin-bottom:12px">💡 价值主张2：可验证闭环</h3>
+      <p style="font-size:14px;color:var(--text-faint);margin-bottom:12px">按场景经营，结论可解释可复用</p>
+      <div class="pfeats">
+        <div class="pfeat">AB验证+护栏指标+复盘模板库</div>
+        <div class="pfeat">灰度放量+回滚兜底，异常可快速退回</div>
+      </div>
+    </div>
+    <div class="card reveal rd3" style="border-color:rgba(255,159,10,.25)">
+      <h3 style="font-size:20px;font-weight:800;margin-bottom:12px">💡 价值主张3：可控可稳</h3>
+      <p style="font-size:14px;color:var(--text-faint);margin-bottom:12px">放心迭代，把优化变成日常能力</p>
+      <div class="pfeats">
+        <div class="pfeat">规则与算法协同，白名单/频控/过滤可控</div>
+        <div class="pfeat">关键链路可观测，效果与稳定性联动</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCT -->
+<section class="section" id="product">
+  <div class="reveal">
+    <div class="sl">02 / Product Capabilities</div>
+    <h2 class="st">融合推荐产品能力总览</h2>
+    <p class="ss">以融合推荐平台为核心，支撑多屏全场景的内容分发与精细化运营：策略可控、分发可扩展、效果可验证、风险可回滚</p>
+  </div>
+  <div class="card reveal" style="margin-top:60px;padding:48px">
+    <h3 style="font-size:20px;font-weight:800;margin-bottom:20px;text-align:center">多屏全场景触点</h3>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;text-align:center;margin-bottom:40px">
+      <div style="padding:24px;background:rgba(10,132,255,.08);border-radius:16px">
+        <div style="font-size:32px;margin-bottom:8px">📺</div>
+        <div style="font-weight:700">大屏 / OTT</div>
+        <div style="font-size:12px;color:var(--text-faint);margin-top:4px">电视端主战场</div>
+      </div>
+      <div style="padding:24px;background:rgba(191,90,242,.08);border-radius:16px">
+        <div style="font-size:32px;margin-bottom:8px">📱</div>
+        <div style="font-weight:700">中屏 / Pad / 车机</div>
+        <div style="font-size:12px;color:var(--text-faint);margin-top:4px">多场景覆盖</div>
+      </div>
+      <div style="padding:24px;background:rgba(48,209,88,.08);border-radius:16px">
+        <div style="font-size:32px;margin-bottom:8px">📲</div>
+        <div style="font-weight:700">小屏 / 小程序 / APP</div>
+        <div style="font-size:12px;color:var(--text-faint);margin-top:4px">移动端入口</div>
+      </div>
+    </div>
+    <div class="ac3">
+      <div class="card" style="padding:28px;border-color:rgba(10,132,255,.15)">
+        <h4 style="font-size:15px;font-weight:700;margin-bottom:10px">首页 / 频道 / 专题 / 详情页</h4>
+        <p style="font-size:12px;color:var(--text-faint)">大屏核心场景</p>
+      </div>
+      <div class="card" style="padding:28px;border-color:rgba(191,90,242,.15)">
+        <h4 style="font-size:15px;font-weight:700;margin-bottom:10px">信息流 / 推荐页 / 专题</h4>
+        <p style="font-size:12px;color:var(--text-faint)">中屏核心场景</p>
+      </div>
+      <div class="card" style="padding:28px;border-color:rgba(48,209,88,.15)">
+        <h4 style="font-size:15px;font-weight:700;margin-bottom:10px">信息流 / 搜索联动 / 活动触达</h4>
+        <p style="font-size:12px;color:var(--text-faint)">小屏核心场景</p>
+      </div>
+    </div>
+  </div>
+  <div class="tech-grid reveal" style="margin-top:32px">
+    <div class="tech-card"><h4>内容理解与供给治理</h4><p>标签/主题/内容池结构化管理</p></div>
+    <div class="tech-card"><h4>用户分层与画像</h4><p>人群包/行为分析精准定向</p></div>
+    <div class="tech-card"><h4>稳定性与合规安全</h4><p>监控/风控/审计全链路保障</p></div>
+    <div class="tech-card"><h4>策略协同与场景化分发</h4><p>热点可切换，策略可配置</p></div>
+    <div class="tech-card"><h4>AB实验+复盘</h4><p>效果可量化，结论可复用</p></div>
+    <div class="tech-card"><h4>统一推荐决策引擎</h4><p>召回+排序+重排+探索</p></div>
+  </div>
+  <div class="stat-row reveal" style="margin-top:48px">
+    <div class="stat-item"><div class="sv">17+</div><div class="sl">落地规模（省份）</div></div>
+    <div class="stat-item"><div class="sv">85+</div><div class="sl">推荐场景数</div></div>
+    <div class="stat-item"><div class="sv">3类</div><div class="sl">屏幕覆盖</div></div>
+  </div>
+</section>
+
+<!-- TECH -->
+<section class="section-sm" id="tech" style="background:linear-gradient(180deg,#000 0%,rgba(191,90,242,.03) 50%,#000 100%)">
+  <div class="reveal">
+    <div class="sl">03 / Technical System</div>
+    <h2 class="st">算法体系<br>从热门到个性化到生成</h2>
+    <p class="ss">阶段越靠后，效果与泛化更强，但对数据质量、线上性能、合规治理要求更高</p>
+  </div>
+  <div class="ac" style="margin-top:60px">
+    <div class="card reveal rd1" style="border-color:rgba(100,100,100,.3)">
+      <h3 style="font-size:20px;font-weight:800;margin-bottom:12px">🎯 阶段一：热门推荐</h3>
+      <p style="font-size:14px;color:var(--text-faint);margin-bottom:16px">人以群分、物以类聚，简单可落地</p>
+      <div class="pills" style="margin-bottom:16px"><span class="pill" style="color:var(--text-faint)">首页热门 / 冷启动兜底</span></div>
+      <div class="pfeats">
+        <div class="pfeat">核心方法：特征工程 + 可解释模型</div>
+        <div class="pfeat">适用场景：分群定向 / 运营可控</div>
+      </div>
+    </div>
+    <div class="card reveal rd2" style="border-color:rgba(10,132,255,.25)">
+      <h3 style="font-size:20px;font-weight:800;margin-bottom:12px">⚡ 阶段二：个性化推荐</h3>
+      <p style="font-size:14px;color:var(--text-faint);margin-bottom:16px">端到端表示学习，多目标优化</p>
+      <div class="pills" style="margin-bottom:16px"><span class="pill" style="color:var(--accent)">首页个性化 / 全量分发</span></div>
+      <div class="pfeats">
+        <div class="pfeat">核心方法：深度神经网络、多目标优化</div>
+        <div class="pfeat">适用场景：信息流个性化 / 全量分发</div>
+      </div>
+    </div>
+    <div class="card reveal rd3" style="border-color:rgba(191,90,242,.25)">
+      <h3 style="font-size:20px;font-weight:800;margin-bottom:12px">🔮 阶段三：生成式推荐（探索中）</h3>
+      <p style="font-size:14px;color:var(--text-faint);margin-bottom:16px">语义理解与生成，跨域泛化更强</p>
+      <div class="pills" style="margin-bottom:16px"><span class="pill" style="color:var(--accent2)">对话推荐 / 长尾补全</span></div>
+      <div class="pfeats">
+        <div class="pfeat">核心方法：语义理解与生成</div>
+        <div class="pfeat">适用场景：对话推荐 / 长尾内容补全</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Architecture -->
+  <div class="reveal" style="margin-top:80px">
+    <h3 style="font-size:24px;font-weight:800;margin-bottom:20px;text-align:center">⚙️ 工程体系：多端统一接入，在线推理×离线训练闭环</h3>
+  </div>
+  <div class="tech-grid reveal" style="margin-top:32px">
+    <div class="tech-card"><h4>数据采集</h4><p>实时+离线双通道采集用户行为数据</p></div>
+    <div class="tech-card"><h4>特征工程</h4><p>用户特征/内容特征/行为序列</p></div>
+    <div class="tech-card"><h4>模型加载</h4><p>灰度发布+版本管理</p></div>
+    <div class="tech-card"><h4>AB实验平台</h4><p>流量分层+显著性检验</p></div>
+    <div class="tech-card"><h4>指标监控</h4><p>QPS/时延/错误率看板</p></div>
+    <div class="tech-card"><h4>告警监控</h4><p>阈值+趋势双预警机制</p></div>
+  </div>
+
+  <!-- Performance -->
+  <div class="card reveal" style="margin-top:40px;padding:48px;border-color:rgba(48,209,88,.2)">
+    <h3 style="font-size:22px;font-weight:800;margin-bottom:20px;text-align:center">⚡ 架构与性能要点：≤100ms 低时延保障</h3>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center">
+      <div style="padding:20px">
+        <div style="font-size:28px;font-weight:900;color:var(--accent3);margin-bottom:8px">≤100ms</div>
+        <div style="font-size:13px;color:var(--text-faint)">端到端时延</div>
+      </div>
+      <div style="padding:20px">
+        <div style="font-size:28px;font-weight:900;color:var(--accent);margin-bottom:8px">分层推理</div>
+        <div style="font-size:13px;color:var(--text-faint)">召回→粗排→精排→重排</div>
+      </div>
+      <div style="padding:20px">
+        <div style="font-size:28px;font-weight:900;color:var(--accent2);margin-bottom:8px">弹性扩缩</div>
+        <div style="font-size:13px;color:var(--text-faint)">HPA动态扩缩容</div>
+      </div>
+      <div style="padding:20px">
+        <div style="font-size:28px;font-weight:900;color:var(--accent4);margin-bottom:8px">熔断回滚</div>
+        <div style="font-size:13px;color:var(--text-faint)">异常自动降级/回退</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OPERATIONS -->
+<section class="section" id="ops">
+  <div class="reveal">
+    <div class="sl">04 / Operations & Validation</div>
+    <h2 class="st">运营与验证体系</h2>
+    <p class="ss">人工+算法协同，AB实验驱动，CTR验证口径，复盘沉淀成模板</p>
+  </div>
+  <div class="ac" style="margin-top:60px">
+    <div class="card reveal rd1">
+      <h3 style="font-size:20px;font-weight:800;margin-bottom:16px">🤝 人工+算法协同</h3>
+      <p style="font-size:14px;color:var(--text-faint);margin-bottom:16px">运营定方向、算法放大规模，用统一策略计划把"可控对象"编排成可执行并可回滚的在线策略</p>
+      <div class="pfeats">
+        <div class="pfeat" style="color:var(--accent);font-weight:700">运营可控：</div>
+        <div class="pfeat" style="padding-left:16px">重点供给（置顶/加权/频控/过滤）</div>
+        <div class="pfeat" style="padding-left:16px">混排配比：人工位/算法位</div>
+        <div class="pfeat" style="padding-left:16px">约束护栏：频控/过滤/合规</div>
+        <div class="pfeat" style="padding-left:16px">生效范围：端/入口/人群/时段</div>
+        <div class="pfeat" style="color:var(--accent3);font-weight:700;margin-top:8px">算法增强：</div>
+        <div class="pfeat" style="padding-left:16px">统一推荐决策引擎驱动分发</div>
+      </div>
+    </div>
+    <div class="card reveal rd2">
+      <h3 style="font-size:20px;font-weight:800;margin-bottom:16px">🧪 AB实验体系</h3>
+      <p style="font-size:14px;color:var(--text-faint);margin-bottom:16px">用标准化实验流水线把策略变更变成"可证明、可解释、可复用"的结论</p>
+      <div class="pfeats">
+        <div class="pfeat">版本×流量×人群×入口×周期×停止规则</div>
+        <div class="pfeat">主指标+护栏+可回滚</div>
+        <div class="pfeat">分层随机优先，样本先算后跑</div>
+        <div class="pfeat">显著性必查，分层必分析</div>
+        <div class="pfeat">趋势先于点值，异常先排查</div>
+      </div>
+    </div>
+    <div class="card reveal rd3">
+      <h3 style="font-size:20px;font-weight:800;margin-bottom:16px">📋 效果验证口径（CTR）</h3>
+      <p style="font-size:14px;color:var(--text-faint);margin-bottom:16px">以CTR衡量承接效率，同时联动过程指标与护栏指标</p>
+      <div class="pfeats">
+        <div class="pfeat" style="color:var(--accent3)">Step1 门控：跳出率/误触率/卡顿失败率</div>
+        <div class="pfeat" style="color:var(--accent3)">Step2 CTR判定：提升且显著（95%）</div>
+        <div class="pfeat" style="color:var(--accent3)">Step3 结论标签：通过/观察/回滚</div>
+        <div class="pfeat">CTR最接近推荐动作</div>
+        <div class="pfeat">对策略改动更敏感，归因成本更低</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Replex template -->
+  <div class="card reveal" style="margin-top:40px;padding:48px;border-color:rgba(255,159,10,.2)">
+    <h3 style="font-size:22px;font-weight:800;margin-bottom:20px">🔄 复盘沉淀机制：统一"结论卡"</h3>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center">
+      <div style="padding:24px;background:rgba(10,132,255,.06);border-radius:16px;border:1px solid rgba(10,132,255,.15)">
+        <div style="font-size:24px;margin-bottom:10px">📌</div>
+        <h4 style="font-size:15px;font-weight:700;margin-bottom:6px">结论</h4>
+        <p style="font-size:12px;color:var(--text-faint)">CTR +X pp，护栏通过</p>
+      </div>
+      <div style="padding:24px;background:rgba(191,90,242,.06);border-radius:16px;border:1px solid rgba(191,90,242,.15)">
+        <div style="font-size:24px;margin-bottom:10px">🔍</div>
+        <h4 style="font-size:15px;font-weight:700;margin-bottom:6px">原因</h4>
+        <p style="font-size:12px;color:var(--text-faint)">供给结构/人群差异/入口位次变化</p>
+      </div>
+      <div style="padding:24px;background:rgba(48,209,88,.06);border-radius:16px;border:1px solid rgba(48,209,88,.15)">
+        <div style="font-size:24px;margin-bottom:10px">🎬</div>
+        <h4 style="font-size:15px;font-weight:700;margin-bottom:6px">动作</h4>
+        <p style="font-size:12px;color:var(--text-faint)">保留哪些策略，哪些改回去</p>
+      </div>
+      <div style="padding:24px;background:rgba(255,159,10,.06);border-radius:16px;border:1px solid rgba(255,159,10,.15)">
+        <div style="font-size:24px;margin-bottom:10px">📦</div>
+        <h4 style="font-size:15px;font-weight:700;margin-bottom:6px">模板</h4>
+        <p style="font-size:12px;color:var(--text-faint)">形成可复用增长模板</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="fl">AITV</div>
+  <div class="ft">泛屏 AI 终端平台 / Powered by Intelligence</div>
+  <div class="fc">© 2026 AITV. All rights reserved.</div>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>
